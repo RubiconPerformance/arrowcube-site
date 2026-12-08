@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Arrow Cube Privacy Policy
 
-Effective date: November 25, 2026
+Effective date: December 8, 2026
 
 Arrow Cube is a mobile puzzle game for Android and iPhone published by Rubicon Performance LLC, a Nevada limited liability company ("Rubicon", "we", "us" or "our"). This policy explains what information the game collects, why, who receives it, how long we keep it and the choices you have. The current version is always at https://rubiconperformance.github.io/arrowcube-site/privacy/.
 
@@ -55,7 +55,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 ## 4. Advertising
 
-- **Who serves the ads:** the game shows ads through AppLovin MAX. MAX picks each ad from AppLovin and from the advertising networks listed in section 5: Unity Ads, InMobi, Pangle, BIGO Ads, Mintegral and Moloco.
+- **Who serves the ads:** the game shows ads through AppLovin MAX. MAX picks each ad from AppLovin and from the advertising networks listed in section 5: Google AdMob and Google bidding, Unity Ads, InMobi, Pangle, BIGO Ads, Mintegral and Moloco.
 - **What those networks receive:** your advertising ID (on iPhone only if you allow tracking), IP address, device information and ad interactions. They use these to choose and measure ads and to prevent fraud.
 - **Measuring our own ads:** when we advertise Arrow Cube on other apps and websites, for example on Meta (Facebook and Instagram), Google and AppLovin, we use AppsFlyer to learn which ads led to installs, purchases and in-game milestones. AppsFlyer sends those results, with an advertising ID or campaign ID, to the platform that showed the ad.
 - **On iPhone:** the game shows Apple's App Tracking Transparency prompt before any partner reads your advertising identifier. If you choose "Ask App Not to Track", no partner receives it.
@@ -67,6 +67,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 | Partner | What it does for Arrow Cube | What it receives | Its privacy policy |
 |---|---|---|---|
 | AppLovin (AppLovin Corporation) | Ad mediation (MAX) and ads, including AppLovin's own; measurement of our ads on AppLovin | Advertising ID, IP address, device and app information, ad interactions, install and purchase events for our campaigns on AppLovin | https://legal.applovin.com/privacy/ |
+| Google AdMob (Google LLC, Google Ireland Limited) | Ads in the game, through MAX, including Google bidding | Advertising ID, app set ID, IP address, device and app information, ad interactions | https://policies.google.com/technologies/partner-sites |
 | Unity Ads (Unity Technologies) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions, app usage time | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | InMobi (InMobi Technology Services Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, app set ID, IP address, device and network information, ad interactions | https://www.inmobi.com/privacy-policy |
 | Pangle (Bytedance Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, IP address (used for city-level location), device information, ad interactions and ad diagnostics | https://www.pangleglobal.com/privacy |
