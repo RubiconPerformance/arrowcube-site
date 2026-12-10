@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Arrow Cube Privacy Policy
 
-Effective date: December 8, 2026
+Effective date: December 10, 2026
 
 Arrow Cube is a mobile puzzle game for Android and iPhone published by Rubicon Performance LLC, a Nevada limited liability company ("Rubicon", "we", "us" or "our"). This policy explains what information the game collects, why, who receives it, how long we keep it and the choices you have. The current version is always at https://rubiconperformance.github.io/arrowcube-site/privacy/.
 
@@ -57,7 +57,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 - **Who serves the ads:** the game shows ads through AppLovin MAX. MAX picks each ad from AppLovin and from the advertising networks listed in section 5: Google AdMob and Google bidding, Unity Ads, InMobi, Pangle, BIGO Ads, Mintegral and Moloco.
 - **What those networks receive:** your advertising ID (on iPhone only if you allow tracking), IP address, device information and ad interactions. They use these to choose and measure ads and to prevent fraud.
-- **Measuring our own ads:** when we advertise Arrow Cube on other apps and websites, for example on Meta (Facebook and Instagram), Google and AppLovin, we use AppsFlyer to learn which ads led to installs, purchases and in-game milestones. AppsFlyer sends those results, with an advertising ID or campaign ID, to the platform that showed the ad.
+- **Measuring our own ads:** when we advertise Arrow Cube on other apps and websites, for example on Meta (Facebook and Instagram), Google and AppLovin, we use AppsFlyer to learn which ads led to installs, purchases and in-game milestones. AppsFlyer sends those results, with an advertising ID or campaign ID, to the platform that showed the ad. On Android, AppsFlyer also sends AppLovin a notice of each install of the game, with its advertising ID, so AppLovin can tell which installs its ads did not drive.
 - **On iPhone:** the game shows Apple's App Tracking Transparency prompt before any partner reads your advertising identifier. If you choose "Ask App Not to Track", no partner receives it.
 - **Personalized ads:** these use information about your activity to choose ads for you. You can turn them off (section 7); you will still see ads, but they will be less tailored to you.
 - **No Ads purchase:** No Ads removes forced ads. Rewarded ads stay available if you choose to watch them.
