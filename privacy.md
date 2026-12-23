@@ -36,7 +36,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 **Purchases.** When you buy something, Google Play or the App Store sends us the product, price, currency, order or transaction number and a purchase token or receipt, so we can verify the purchase and give you what you bought. Google or Apple handles the payment: we never see your card or payment details.
 
-**Diagnostics.** Crash reports, error types, start-up and loading times, frame rate, the refresh rate of your display, memory use, and your device model, operating system version and app version.
+**Diagnostics.** Crash reports and where in the game they happened, error types, start-up and loading times, frame rate, the refresh rate of your display, memory use, and your device model, operating system version and app version.
 
 **Approximate location.** Your country or region, worked out from your IP address and from your phone's mobile network or store billing country. The game does not ask for or use your precise (GPS) location.
 
