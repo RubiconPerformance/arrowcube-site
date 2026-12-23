@@ -156,7 +156,7 @@ Arrow Cube is not directed to children under 13, and we do not knowingly collect
 
 ## 13. Changes to this policy
 
-If we change this policy, we update the effective date at the top of this page. If a change is material, we also tell you in the game before it takes effect.
+If we change this policy, we update the effective date at the top of this page. If a change is material, we also say so in the game before it takes effect, in one short line with a link to this page.
 
 ## 14. Contact us
 
