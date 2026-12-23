@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Arrow Cube Privacy Policy
 
-Effective date: December 23, 2026
+Effective date: December 24, 2026
 
 Arrow Cube is a mobile puzzle game for Android and iPhone published by Rubicon Performance LLC, a Nevada limited liability company ("Rubicon", "we", "us" or "our"). This policy explains what information the game collects, why, who receives it, how long we keep it and the choices you have. The current version is always at https://rubiconperformance.github.io/arrowcube-site/privacy/.
 
@@ -31,12 +31,12 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 - Identifiers our analytics, attribution and crash-reporting tools create for the app on your device.
 
 **Gameplay and app activity.**
-- The levels you start, win and fail, the boosters and rewards you use, the screens you open, how long you play, and the ads you see and tap.
+- The levels you start, win and fail, the boosters and rewards you use, the coins you have when a reward is offered, the screens you open, how long you play, and the ads you see and tap.
 - Settings you change, including your consent and personalized-ads choices.
 
 **Purchases.** When you buy something, Google Play or the App Store sends us the product, price, currency, order or transaction number and a purchase token or receipt, so we can verify the purchase and give you what you bought. Google or Apple handles the payment: we never see your card or payment details.
 
-**Diagnostics.** Crash reports, error types, start-up and loading times, frame rate, memory use, and your device model, operating system version and app version.
+**Diagnostics.** Crash reports and where in the game they happened, how the game last closed, error types, start-up and loading times, frame rate, the refresh rate of your display, memory size and use, whether your phone runs hot, whether the game came from an app store, and your device model, operating system version and app version.
 
 **Approximate location.** Your country or region, worked out from your IP address and from your phone's mobile network or store billing country. The game does not ask for or use your precise (GPS) location.
 
@@ -44,7 +44,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 ## 3. How we use information
 
-- **To run the game:** save and restore your progress and purchases, verify purchases, deliver rewards, set the difficulty of levels and adjust settings and offers remotely.
+- **To run the game:** save and restore your progress and purchases, verify purchases, deliver rewards, set the difficulty of levels and adjust settings and offers remotely. The game loads a small settings file that is the same for everybody; the server sees your IP address, as with any web page.
 - **To understand and improve the game:** see which levels are too hard or too easy, where players stop, what crashes and what runs slowly.
 - **For advertising:**
   - Show ads in the game, including rewarded ads you choose to watch.
@@ -80,7 +80,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 | Advertising platforms where we advertise Arrow Cube, such as Meta, Google and AppLovin | Measuring and improving our own ads | Install, purchase and milestone events with an advertising ID or campaign ID, sent through AppsFlyer | Each platform's own policy, for example https://www.facebook.com/privacy/policy/ |
 | Google (Google LLC, Google Ireland Limited) | Google Play billing; Firebase and Google Analytics for app analytics; Google's consent form (User Messaging Platform) | Identifiers, in-game events, purchase records, approximate location, diagnostics, consent choices | https://policies.google.com/privacy |
 | Apple (Apple Inc.) | App Store purchases on iPhone | Purchase records (Apple handles the payment) | https://www.apple.com/legal/privacy/ |
-| PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, purchase events, which ad campaign or creative led to an install (for paid installs), approximate location | https://posthog.com/privacy |
+| PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, purchase events, which ad campaign or creative led to an install (for paid installs), approximate location, diagnostics and device information | https://posthog.com/privacy |
 | Sentry (Functional Software, Inc.) | Crash and error reports | Crash reports, diagnostics, device information, an installation ID, and your player ID where you have given consent or consent is not required | https://sentry.io/privacy/ |
 | Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens | Used only to run these services for Arrow Cube |
 
@@ -156,7 +156,7 @@ Arrow Cube is not directed to children under 13, and we do not knowingly collect
 
 ## 13. Changes to this policy
 
-If we change this policy, we update the effective date at the top of this page. If a change is material, we also tell you in the game before it takes effect.
+If we change this policy, we update the effective date at the top of this page. If a change is material, we also say so in the game before it takes effect, in one short line with a link to this page.
 
 ## 14. Contact us
 
