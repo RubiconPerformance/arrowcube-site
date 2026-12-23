@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Arrow Cube Privacy Policy
 
-Effective date: December 23, 2026
+Effective date: December 24, 2026
 
 Arrow Cube is a mobile puzzle game for Android and iPhone published by Rubicon Performance LLC, a Nevada limited liability company ("Rubicon", "we", "us" or "our"). This policy explains what information the game collects, why, who receives it, how long we keep it and the choices you have. The current version is always at https://rubiconperformance.github.io/arrowcube-site/privacy/.
 
@@ -31,12 +31,12 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 - Identifiers our analytics, attribution and crash-reporting tools create for the app on your device.
 
 **Gameplay and app activity.**
-- The levels you start, win and fail, the boosters and rewards you use, the screens you open, how long you play, and the ads you see and tap.
+- The levels you start, win and fail, the boosters and rewards you use, the coins you have when a reward is offered, the screens you open, how long you play, and the ads you see and tap.
 - Settings you change, including your consent and personalized-ads choices.
 
 **Purchases.** When you buy something, Google Play or the App Store sends us the product, price, currency, order or transaction number and a purchase token or receipt, so we can verify the purchase and give you what you bought. Google or Apple handles the payment: we never see your card or payment details.
 
-**Diagnostics.** Crash reports, error types, start-up and loading times, frame rate, memory use, and your device model, operating system version and app version.
+**Diagnostics.** Crash reports, error types, start-up and loading times, frame rate, the refresh rate of your display, memory use, and your device model, operating system version and app version.
 
 **Approximate location.** Your country or region, worked out from your IP address and from your phone's mobile network or store billing country. The game does not ask for or use your precise (GPS) location.
 
@@ -44,7 +44,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 ## 3. How we use information
 
-- **To run the game:** save and restore your progress and purchases, verify purchases, deliver rewards, set the difficulty of levels and adjust settings and offers remotely.
+- **To run the game:** save and restore your progress and purchases, verify purchases, deliver rewards, set the difficulty of levels and adjust settings and offers remotely. The game loads a small settings file that is the same for everybody; the server sees your IP address, as with any web page.
 - **To understand and improve the game:** see which levels are too hard or too easy, where players stop, what crashes and what runs slowly.
 - **For advertising:**
   - Show ads in the game, including rewarded ads you choose to watch.
