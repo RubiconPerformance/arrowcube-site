@@ -15,7 +15,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 ## 1. The short version
 
 - You can play without creating an account. We never ask for your name, email address or phone number in the game.
-- The game uses device identifiers, gameplay events, purchase records, crash reports and your approximate location (country or region, from your IP address) to run the game, fix problems, show ads and measure our advertising.
+- The game uses device identifiers, gameplay events, purchase records, crash reports and your approximate location (from your IP address: your country, and with two services your region and city) to run the game, fix problems, show ads and measure our advertising.
 - We work with advertising, attribution and analytics partners, named in section 5. Some of them use this information for their own purposes, as their own policies explain.
 - We do not sell your information for money. You can turn off personalized ads at any time in the game's Settings, and you can ask us to delete your information.
 - In the EEA, the UK and Switzerland we ask for your consent first, through Google's consent form when you start the game. On iPhone, the game asks Apple's permission before any partner can use your advertising identifier.
@@ -38,7 +38,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 **Diagnostics.** Crash reports and where in the game they happened, how the game last closed, error types, start-up and loading times, frame rate, the refresh rate of your display, memory size and use, whether your phone runs hot, whether the game came from an app store, and your device model, operating system version and app version.
 
-**Approximate location.** Your country or region, worked out from your IP address and from your phone's mobile network or store billing country. The game does not ask for or use your precise (GPS) location.
+**Approximate location.** We work out your country from your IP address and from your phone's mobile network or store billing country. Two services we use also work out a finer place from your IP address: Google Analytics your region and city (it does not keep the address), and AppsFlyer your region, city and postal code (it keeps them with the address). Until December 24, 2026, our analytics service PostHog also kept your IP address and the city, postal code and approximate coordinates worked out from it, and our crash reports carried your region and city. Since then PostHog keeps only the country and our crash reports no place at all. The older records are deleted or anonymized within the time in section 9. The game does not ask for or use your precise (GPS) location.
 
 **Information you send us.** If you email us, we receive your email address and whatever you write, and we use it to answer you.
 
@@ -76,11 +76,11 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 | Moloco (Moloco, Inc.) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://www.moloco.com/terms-and-policies/advertising-privacy-notice |
 | DT Exchange (Digital Turbine (IL) Ltd., formerly Fyber) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://www.digitalturbine.com/legal/privacy-policy |
 | Liftoff Monetize (Liftoff Mobile, Inc. and Vungle SEA Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://liftoff.ai/privacy-policy/ |
-| AppsFlyer (AppsFlyer Ltd.) | Attribution: which ad led to an install, and the milestones and purchases that followed | Advertising ID (on iPhone only if you allow tracking), IP address, device information, install and in-game events, purchase values | https://www.appsflyer.com/legal/services-privacy-policy/ |
+| AppsFlyer (AppsFlyer Ltd.) | Attribution: which ad led to an install, and the milestones and purchases that followed | Advertising ID (on iPhone only if you allow tracking), IP address, approximate location, device information, install and in-game events, purchase values | https://www.appsflyer.com/legal/services-privacy-policy/ |
 | Advertising platforms where we advertise Arrow Cube, such as Meta, Google and AppLovin | Measuring and improving our own ads | Install, purchase and milestone events with an advertising ID or campaign ID, sent through AppsFlyer | Each platform's own policy, for example https://www.facebook.com/privacy/policy/ |
 | Google (Google LLC, Google Ireland Limited) | Google Play billing; Firebase and Google Analytics for app analytics; Google's consent form (User Messaging Platform) | Identifiers, in-game events, purchase records, approximate location, diagnostics, consent choices | https://policies.google.com/privacy |
 | Apple (Apple Inc.) | App Store purchases on iPhone | Purchase records (Apple handles the payment) | https://www.apple.com/legal/privacy/ |
-| PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, purchase events, which ad campaign or creative led to an install (for paid installs), approximate location, diagnostics and device information | https://posthog.com/privacy |
+| PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, purchase events, which ad campaign or creative led to an install (for paid installs), country, diagnostics and device information | https://posthog.com/privacy |
 | Sentry (Functional Software, Inc.) | Crash and error reports | Crash reports, diagnostics, device information, an installation ID, and your player ID where you have given consent or consent is not required | https://sentry.io/privacy/ |
 | Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens | Used only to run these services for Arrow Cube |
 
