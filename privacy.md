@@ -22,7 +22,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 ## 2. Information we collect
 
-**Information the game keeps on your device.** Your progress, coins, boosters, settings, profile name, icon and frame, and the items you own are saved on your phone. Your profile name never leaves your device.
+**Information the game keeps on your device.** Your progress, coins, boosters, settings, profile name, icon and frame, and the items you own are saved on your phone. We never receive your profile name. If your phone makes backups, a copy of the game's data with this name in it lies in your own Google or Apple account.
 
 **Device and app identifiers.**
 - A random player ID the game creates when you first open it.
@@ -55,7 +55,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 ## 4. Advertising
 
-- **Who serves the ads:** the game shows ads through AppLovin MAX. MAX picks each ad from AppLovin and from the advertising networks listed in section 5: Google AdMob and Google bidding, Unity Ads, InMobi, Pangle, BIGO Ads, Mintegral, Moloco, DT Exchange and Liftoff Monetize.
+- **Who serves the ads:** the game shows ads through AppLovin MAX. MAX picks each ad from AppLovin and from the advertising networks listed in section 5: Google AdMob and Google bidding, Unity Ads, InMobi, Pangle, Mintegral, Moloco, DT Exchange and Liftoff Monetize.
 - **What those networks receive:** your advertising ID (on iPhone only if you allow tracking), IP address, device information and ad interactions. They use these to choose and measure ads and to prevent fraud.
 - **Measuring our own ads:** when we advertise Arrow Cube on other apps and websites, for example on Meta (Facebook and Instagram), Google, AppLovin, Unity Ads and Mintegral, we use AppsFlyer to learn which ads led to installs, purchases and in-game milestones. AppsFlyer sends those results, with an advertising ID or campaign ID, to the platform that showed the ad. AppsFlyer also asks Meta and Google whether one of their ads brought an install, with its advertising ID. On Android, AppsFlyer also sends AppLovin, Unity Ads and Mintegral a notice of each install of the game, and of the purchases (with their values), registrations and levels reached that follow, with its advertising ID and IP address, including installs their ads did not drive. Each uses this to tell which installs its ads drove and to measure and improve its ads for Arrow Cube.
 - **On iPhone:** the game shows Apple's App Tracking Transparency prompt before any partner reads your advertising identifier. If you choose "Ask App Not to Track", no partner receives it.
@@ -67,21 +67,20 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 | Partner | What it does for Arrow Cube | What it receives | Its privacy policy |
 |---|---|---|---|
 | AppLovin (AppLovin Corporation) | Ad mediation (MAX) and ads, including AppLovin's own; measurement of our ads on AppLovin | Advertising ID, the game's random player ID (only if you allow personalized ads), IP address, device and app information, ad interactions; through AppsFlyer, each install and the purchases, registrations and levels reached that follow, including installs its ads did not drive | https://legal.applovin.com/privacy/ |
-| Google AdMob (Google LLC, Google Ireland Limited) | Ads in the game, through MAX, including Google bidding | Advertising ID, app set ID, IP address, device and app information, ad interactions | https://policies.google.com/technologies/partner-sites |
+| Google AdMob (Google LLC, Google Ireland Limited) | Ads in the game, through MAX, including Google bidding | Advertising ID, app set ID, IP address, device and app information, ad interactions, diagnostics and, where it applies, other identifiers of accounts signed in on your phone | https://policies.google.com/technologies/partner-sites |
 | Unity (Unity Technologies) | Ads in the game, through MAX, and in-app purchases; measurement of our ads on Unity Ads | For ads: advertising ID, IP address, device information, ad interactions, app usage time. For in-app purchases: when you tap a price, cancel or buy, the product, its price, the order and its receipt, device information, languages and install time; this part does not depend on your choice about ads and analytics. Through AppsFlyer: each install and the purchases, registrations and levels reached that follow, including installs its ads did not drive | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | InMobi (InMobi Technology Services Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, app set ID, IP address, device and network information, ad interactions | https://www.inmobi.com/privacy-policy |
 | Pangle (Bytedance Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, IP address (used for city-level location), device information, ad interactions and ad diagnostics | https://www.pangleglobal.com/privacy |
-| BIGO Ads (BIGO Technology Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://bigoads.com/privacy |
 | Mintegral | Ads in the game, through MAX; measurement of our ads on Mintegral | Advertising ID, IP address, device and app information, ad views and clicks; through AppsFlyer, each install and the purchases, registrations and levels reached that follow, including installs its ads did not drive | https://www.mintegral.com/en/privacy |
 | Moloco (Moloco, Inc.) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://www.moloco.com/terms-and-policies/advertising-privacy-notice |
 | DT Exchange (Digital Turbine (IL) Ltd., formerly Fyber) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://www.digitalturbine.com/legal/privacy-policy |
 | Liftoff Monetize (Liftoff Mobile, Inc. and Vungle SEA Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://liftoff.ai/privacy-policy/ |
-| AppsFlyer (AppsFlyer Ltd.) | Attribution: which ad led to an install, and the milestones and purchases that followed | Advertising ID (on iPhone only if you allow tracking), the game's random player ID (only if you allow personalized ads), IP address, approximate location, device information, install and in-game events, purchase values | https://www.appsflyer.com/legal/services-privacy-policy/ |
+| AppsFlyer (AppsFlyer Ltd.) | Attribution: which ad led to an install, and the milestones and purchases that followed | Advertising ID (on iPhone only if you allow tracking), the game's random player ID (only if you allow personalized ads), IP address, approximate location, device information, install and in-game events, the ads you see in the game and what each one earns us, purchase values | https://www.appsflyer.com/legal/services-privacy-policy/ |
 | Advertising platforms where we advertise Arrow Cube, such as Meta, Google and AppLovin | Measuring and improving our own ads | Install, purchase and milestone events with an advertising ID or campaign ID, sent through AppsFlyer | Each platform's own policy, for example https://www.facebook.com/privacy/policy/ |
-| Google (Google LLC, Google Ireland Limited) | Google Play billing; Firebase and Google Analytics for app analytics; Google's consent form (User Messaging Platform) | Identifiers, in-game events, purchase records, approximate location, diagnostics, consent choices | https://policies.google.com/privacy |
+| Google (Google LLC, Google Ireland Limited) | Google Play billing; Firebase and Google Analytics for app analytics; Google's consent form (User Messaging Platform) | Identifiers, in-game events, the ads you see in the game and what each one earns us, purchase records, experiment group, which of our ads led to an install, approximate location, diagnostics, consent choices | https://policies.google.com/privacy |
 | Apple (Apple Inc.) | App Store purchases on iPhone | Purchase records (Apple handles the payment) | https://www.apple.com/legal/privacy/ |
-| PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, purchase events, which ad campaign or creative led to an install (for paid installs), country, diagnostics and device information | https://posthog.com/privacy |
-| Sentry (Functional Software, Inc.) | Crash and error reports | Crash reports, diagnostics, device information, an installation ID, and your player ID where you have given consent or consent is not required | https://sentry.io/privacy/ |
+| PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, the ads you see in the game and what each one earns us, purchase events, which ad campaign or creative led to an install (for paid installs), experiment group, your consent choices, country, diagnostics and device information | https://posthog.com/privacy |
+| Sentry (Functional Software, Inc.) | Crash and error reports | Crash reports, diagnostics, device information, an installation ID, experiment group, and your player ID where you have given consent or consent is not required | https://sentry.io/privacy/ |
 | Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens | Used only to run these services for Arrow Cube |
 
 We may also disclose information:
@@ -113,7 +112,7 @@ If you play in the European Economic Area, the United Kingdom or Switzerland, th
   - The steps are also at https://rubiconperformance.github.io/arrowcube-site/delete-data/.
   - We answer within 30 days.
   - We delete or anonymize your information, and ask the partners that hold it on our behalf to do the same.
-  - Uninstalling the game deletes what is stored on your phone, but not what was already sent to us or our partners; ask us for that.
+  - Uninstalling the game deletes what is stored on your phone, but not a backup your phone has made, and not what was already sent to us or our partners; ask us for that.
 - **Complaints:** if you are in the EEA, the UK or Switzerland, you can also complain to your local data protection authority.
 
 ## 8. United States privacy rights
