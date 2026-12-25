@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Arrow Cube Privacy Policy
 
-Effective date: December 24, 2026
+Effective date: December 25, 2026
 
 Arrow Cube is a mobile puzzle game for Android and iPhone published by Rubicon Performance LLC, a Nevada limited liability company ("Rubicon", "we", "us" or "our"). This policy explains what information the game collects, why, who receives it, how long we keep it and the choices you have. The current version is always at https://rubiconperformance.github.io/arrowcube-site/privacy/.
 
@@ -66,7 +66,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 | Partner | What it does for Arrow Cube | What it receives | Its privacy policy |
 |---|---|---|---|
-| AppLovin (AppLovin Corporation) | Ad mediation (MAX) and ads, including AppLovin's own; measurement of our ads on AppLovin | Advertising ID, IP address, device and app information, ad interactions; through AppsFlyer, each install and the purchases, registrations and levels reached that follow, including installs its ads did not drive | https://legal.applovin.com/privacy/ |
+| AppLovin (AppLovin Corporation) | Ad mediation (MAX) and ads, including AppLovin's own; measurement of our ads on AppLovin | Advertising ID, the game's random player ID (only if you allow personalized ads), IP address, device and app information, ad interactions; through AppsFlyer, each install and the purchases, registrations and levels reached that follow, including installs its ads did not drive | https://legal.applovin.com/privacy/ |
 | Google AdMob (Google LLC, Google Ireland Limited) | Ads in the game, through MAX, including Google bidding | Advertising ID, app set ID, IP address, device and app information, ad interactions | https://policies.google.com/technologies/partner-sites |
 | Unity (Unity Technologies) | Ads in the game, through MAX, and in-app purchases; measurement of our ads on Unity Ads | For ads: advertising ID, IP address, device information, ad interactions, app usage time. For in-app purchases: when you tap a price, cancel or buy, the product, its price, the order and its receipt, device information, languages and install time; this part does not depend on your choice about ads and analytics. Through AppsFlyer: each install and the purchases, registrations and levels reached that follow, including installs its ads did not drive | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | InMobi (InMobi Technology Services Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, app set ID, IP address, device and network information, ad interactions | https://www.inmobi.com/privacy-policy |
@@ -76,7 +76,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 | Moloco (Moloco, Inc.) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://www.moloco.com/terms-and-policies/advertising-privacy-notice |
 | DT Exchange (Digital Turbine (IL) Ltd., formerly Fyber) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://www.digitalturbine.com/legal/privacy-policy |
 | Liftoff Monetize (Liftoff Mobile, Inc. and Vungle SEA Pte. Ltd.) | Ads in the game, through MAX | Advertising ID, IP address, device information, ad interactions | https://liftoff.ai/privacy-policy/ |
-| AppsFlyer (AppsFlyer Ltd.) | Attribution: which ad led to an install, and the milestones and purchases that followed | Advertising ID (on iPhone only if you allow tracking), IP address, approximate location, device information, install and in-game events, purchase values | https://www.appsflyer.com/legal/services-privacy-policy/ |
+| AppsFlyer (AppsFlyer Ltd.) | Attribution: which ad led to an install, and the milestones and purchases that followed | Advertising ID (on iPhone only if you allow tracking), the game's random player ID (only if you allow personalized ads), IP address, approximate location, device information, install and in-game events, purchase values | https://www.appsflyer.com/legal/services-privacy-policy/ |
 | Advertising platforms where we advertise Arrow Cube, such as Meta, Google and AppLovin | Measuring and improving our own ads | Install, purchase and milestone events with an advertising ID or campaign ID, sent through AppsFlyer | Each platform's own policy, for example https://www.facebook.com/privacy/policy/ |
 | Google (Google LLC, Google Ireland Limited) | Google Play billing; Firebase and Google Analytics for app analytics; Google's consent form (User Messaging Platform) | Identifiers, in-game events, purchase records, approximate location, diagnostics, consent choices | https://policies.google.com/privacy |
 | Apple (Apple Inc.) | App Store purchases on iPhone | Purchase records (Apple handles the payment) | https://www.apple.com/legal/privacy/ |
