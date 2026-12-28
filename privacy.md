@@ -82,7 +82,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 | Apple (Apple Inc.) | App Store purchases on iPhone | Purchase records (Apple handles the payment) | https://www.apple.com/legal/privacy/ |
 | PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, the ads you see in the game and what each one earns us, purchase events, which ad campaign or creative led to an install (for paid installs), experiment group, your consent choices, country, diagnostics and device information | https://posthog.com/privacy |
 | Sentry (Functional Software, Inc.) | Crash and error reports | Crash reports, diagnostics, device information, an installation ID, experiment group, and your player ID where you have given consent or consent is not required | https://sentry.io/privacy/ |
-| Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens | Used only to run these services for Arrow Cube |
+| Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, IP address, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens | Used only to run these services for Arrow Cube |
 
 We may also disclose information:
 - when the law requires it;
