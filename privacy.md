@@ -140,7 +140,7 @@ Depending on the state you live in, you may have the right to:
 ## 9. How long we keep information
 
 - **Analytics, diagnostics and crash reports:** no longer than 24 months, then deleted or anonymized.
-- **The moves of a level:** 14 days, then deleted. Until it has been sent, a record waits on your phone for up to 3 days. Our host's backups may hold a record for up to 30 more days.
+- **The moves of a level:** 14 days, then deleted. Until it has been sent, a record waits on your phone for up to 4 days. Our host's backups may hold a record for up to 30 more days.
 - **Purchase records:** as long as tax and accounting law requires.
 - **Emails you send us:** as long as we need them to help you, and no longer than 24 months after the conversation ends.
 - **On your phone:** what the game stores there stays until you uninstall the game or clear its data.
