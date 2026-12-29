@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Arrow Cube Privacy Policy
 
-Effective date: December 28, 2026
+Effective date: December 29, 2026
 
 Arrow Cube is a mobile puzzle game for Android and iPhone published by Rubicon Performance LLC, a Nevada limited liability company ("Rubicon", "we", "us" or "our"). This policy explains what information the game collects, why, who receives it, how long we keep it and the choices you have. The current version is always at https://rubiconperformance.github.io/arrowcube-site/privacy/.
 
@@ -16,6 +16,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 
 - You can play without creating an account. We never ask for your name, email address or phone number in the game.
 - The game uses device identifiers, gameplay events, purchase records, crash reports and your approximate location (from your IP address: your country, and with two services your region and city) to run the game, fix problems, show ads and measure our advertising.
+- Outside the EEA, the UK and Switzerland we record how you play (your taps, never your screen) to see where the game is too hard or unclear. Section 2 says what a record holds, section 7 how you stop it.
 - We work with advertising, attribution and analytics partners, named in section 5. Some of them use this information for their own purposes, as their own policies explain.
 - We do not sell your information for money. You can turn off personalized ads at any time in the game's Settings, and you can ask us to delete your information.
 - In the EEA, the UK and Switzerland we ask for your consent first, through Google's consent form when you start the game. On iPhone, the game asks Apple's permission before any partner can use your advertising identifier.
@@ -33,7 +34,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 **Gameplay and app activity.**
 - The levels you start, win and fail, the boosters and rewards you use, the coins you have when a reward is offered, the screens you open, how long you play, and the ads you see and tap.
 - Settings you change, including your consent and personalized-ads choices.
-- **The moves of a level (not in the EEA, the UK and Switzerland).** Which arrows you tap and when, how you turn and zoom the block, the boosters you use, when you retry or leave, when an ad starts and ends, and how smoothly the game runs, together with the game's version and the amount of memory and the screen size of your phone. We play a level back on our own copy of the board to see where it is too hard, unclear or broken, and how new players who come from our ads get on. These records carry a random number that is new every time you start the game. They carry no player ID, no device or advertising ID, no country and no picture of your screen, and we do not link them to you, to a purchase or to an installation of the game.
+- **The moves of a level and of a visit (not in the EEA, the UK and Switzerland).** Which arrows you tap and when, how you turn and zoom the block, the boosters you use, when you retry or leave, when an ad starts and ends, and how smoothly the game runs. Versions released on or after December 31, 2026 also record the rest of your visit: which screens and windows open, which buttons you press, where on the screen you tap, what you are given, and when you leave. With them go the game's version, the amount of memory and the screen size of your phone, your groups in our tests, whether this is your first visit, and the name of the ad of ours that brought you to the game. We play a visit back on our own copy of the game to see where it is too hard, unclear or broken, and how new players who come from our ads get on. These records carry a random number that is new every time you start the game or come back to it. They carry no player ID, no device or advertising ID, no country and no picture of your screen, nothing you type, and nothing of a payment but that its window opened and closed, and we do not link them to you, to a purchase or to an installation of the game.
 
 **Purchases.** When you buy something, Google Play or the App Store sends us the product, price, currency, order or transaction number and a purchase token or receipt, so we can verify the purchase and give you what you bought. Google or Apple handles the payment: we never see your card or payment details.
 
@@ -83,7 +84,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 | Apple (Apple Inc.) | App Store purchases on iPhone | Purchase records (Apple handles the payment) | https://www.apple.com/legal/privacy/ |
 | PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, the ads you see in the game and what each one earns us, purchase events, which ad campaign or creative led to an install (for paid installs), experiment group, your consent choices, country, diagnostics and device information | https://posthog.com/privacy |
 | Sentry (Functional Software, Inc.) | Crash and error reports | Crash reports, diagnostics, device information, an installation ID, experiment group, and your player ID where you have given consent or consent is not required | https://sentry.io/privacy/ |
-| Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, IP address, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens. The moves of a level go to our own server only, without your player ID, and to no partner | Used only to run these services for Arrow Cube |
+| Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, IP address, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens. The moves of a level and of a visit go to our own server only, without your player ID, and to no partner | Used only to run these services for Arrow Cube |
 
 We may also disclose information:
 - when the law requires it;
@@ -109,7 +110,7 @@ If you play in the European Economic Area, the United Kingdom or Switzerland, th
   - On Android, you can reset or delete your advertising ID in your phone's settings (Settings > Google > Ads, or Settings > Privacy > Ads, depending on your phone).
   - On iPhone, you can allow or stop tracking for Arrow Cube at any time in Settings > Privacy & Security > Tracking.
 - **Notifications:** turn game notifications off in Settings, or in your phone's settings. Notifications are scheduled on your phone; no information is sent to schedule them.
-- **The moves of a level:** turn off Personalized ads in Settings > Privacy and consent, and the game stops recording them. Because we do not link them to you, we cannot find yours to delete it; we delete every record after 14 days, and our host's backups may hold it for up to 30 more days.
+- **The moves of a level and of a visit:** turn off Personalized ads in Settings > Privacy and consent, and the game stops recording them. Because we do not link them to you, we cannot find yours to delete it; we delete every record after 14 days, and our host's backups may hold it for up to 30 more days.
 - **Access, correction, deletion and objection:** email support-arrowcube@rubiconperform.com.
   - Settings > Contact Us opens an email with your player ID already in it. We need that ID to find your information, because we do not know your name or email address.
   - The steps are also at https://rubiconperformance.github.io/arrowcube-site/delete-data/.
@@ -140,7 +141,7 @@ Depending on the state you live in, you may have the right to:
 ## 9. How long we keep information
 
 - **Analytics, diagnostics and crash reports:** no longer than 24 months, then deleted or anonymized.
-- **The moves of a level:** 14 days, then deleted. Until it has been sent, a record waits on your phone for up to 4 days. Our host's backups may hold a record for up to 30 more days.
+- **The moves of a level and of a visit:** 14 days, then deleted. Until it has been sent, a record waits on your phone for up to 4 days. Our host's backups may hold a record for up to 30 more days.
 - **Purchase records:** as long as tax and accounting law requires.
 - **Emails you send us:** as long as we need them to help you, and no longer than 24 months after the conversation ends.
 - **On your phone:** what the game stores there stays until you uninstall the game or clear its data.
@@ -169,3 +170,4 @@ Rubicon Performance LLC (Nevada, United States)
 - Developer contact: apps@rubiconperform.com
 - Website: https://rubiconperform.com
 - Support page: https://rubiconperformance.github.io/arrowcube-site/support/
+
