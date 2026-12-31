@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Arrow Cube Privacy Policy
 
-Effective date: December 30, 2026
+Effective date: December 31, 2026
 
 Arrow Cube is a mobile puzzle game for Android and iPhone published by Rubicon Performance LLC, a Nevada limited liability company ("Rubicon", "we", "us" or "our"). This policy explains what information the game collects, why, who receives it, how long we keep it and the choices you have. The current version is always at https://rubiconperformance.github.io/arrowcube-site/privacy/.
 
@@ -84,7 +84,7 @@ Questions about this policy or your information: support-arrowcube@rubiconperfor
 | Apple (Apple Inc.) | App Store purchases on iPhone | Purchase records (Apple handles the payment) | https://www.apple.com/legal/privacy/ |
 | PostHog (PostHog, Inc.) | Product analytics, stored in the United States | Player ID, session ID, gameplay events, the ads you see in the game and what each one earns us, purchase events, which ad campaign or creative led to an install (for paid installs), experiment group, your consent choices, country, diagnostics and device information | https://posthog.com/privacy |
 | Sentry (Functional Software, Inc.) | Crash and error reports | Crash reports, diagnostics, device information, an installation ID, experiment group, and your player ID where you have given consent or consent is not required | https://sentry.io/privacy/ |
-| Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, IP address, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens. The moves of a level and of a visit go to our own servers only, without your player ID, and to no partner | Used only to run these services for Arrow Cube |
+| Our servers and our game-operations partner | The difficulty and remote-settings service and the purchase-verification service, run for us | Player ID, IP address, app version, country, the type of campaign that brought you to the game, experiment group, purchase receipts and tokens. The moves of a level and of a visit go to servers of our own team, without your player ID | Used only to run these services for Arrow Cube |
 
 We may also disclose information:
 - when the law requires it;
@@ -110,7 +110,7 @@ If you play in the European Economic Area, the United Kingdom or Switzerland, th
   - On Android, you can reset or delete your advertising ID in your phone's settings (Settings > Google > Ads, or Settings > Privacy > Ads, depending on your phone).
   - On iPhone, you can allow or stop tracking for Arrow Cube at any time in Settings > Privacy & Security > Tracking.
 - **Notifications:** turn game notifications off in Settings, or in your phone's settings. Notifications are scheduled on your phone; no information is sent to schedule them.
-- **The moves of a level and of a visit:** turn off Personalized ads in Settings > Privacy and consent, and the game stops recording them. Because we do not link them to you, we cannot find yours to delete it; we delete every record after 14 days, and our hosts' backups may hold it for up to 30 more days.
+- **The moves of a level and of a visit:** turn off Personalized ads in Settings > Privacy and consent, and the game stops recording them. Because we do not link them to you, we cannot find yours to delete it; we delete every record after 16 days at the latest, and our hosts' backups may hold it for up to 30 more days.
 - **Access, correction, deletion and objection:** email support-arrowcube@rubiconperform.com.
   - Settings > Contact Us opens an email with your player ID already in it. We need that ID to find your information, because we do not know your name or email address.
   - The steps are also at https://rubiconperformance.github.io/arrowcube-site/delete-data/.
@@ -141,7 +141,7 @@ Depending on the state you live in, you may have the right to:
 ## 9. How long we keep information
 
 - **Analytics, diagnostics and crash reports:** no longer than 24 months, then deleted or anonymized.
-- **The moves of a level and of a visit:** 14 days, then deleted. Until it has been sent, a record waits on your phone for up to 4 days. Our hosts' backups may hold a record for up to 30 more days.
+- **The moves of a level and of a visit:** up to 16 days, then deleted. Until it has been sent, a record waits on your phone for up to 4 days. Our hosts' backups may hold a record for up to 30 more days.
 - **Purchase records:** as long as tax and accounting law requires.
 - **Emails you send us:** as long as we need them to help you, and no longer than 24 months after the conversation ends.
 - **On your phone:** what the game stores there stays until you uninstall the game or clear its data.
